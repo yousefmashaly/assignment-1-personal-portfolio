@@ -1,0 +1,200 @@
+body{
+    width: 80%;
+    margin: auto;
+    background-color: rgb(199, 232, 233);
+}
+
+
+/*header*/
+
+header{
+    margin: 20px auto;
+    text-align: center;
+    background-color: rgb(1, 41, 142);
+    padding: 15px;
+    border-radius: 15px;
+}
+header h1{
+    color: white;
+    text-transform: capitalize;
+}
+header p{
+    color: rgba(240, 248, 255, 0.669);
+    text-transform: capitalize;
+}
+header a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    background-color: rgba(240, 219, 219, 0.292);
+    padding: 7px;
+    border-radius: 7px;
+    margin: 5px;
+}
+
+
+/*about*/
+
+.about{
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    background-color: white;
+    margin: 20px auto;
+}
+.about h2{
+    text-transform: capitalize;
+    color:rgb(1, 41, 142) ;
+    font-size: 25px;
+}
+
+.about img{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    vertical-align: top;
+}
+.me{
+     display: inline-block;
+    vertical-align: top;
+    margin-left:25px;
+}
+.about p{
+   
+    font-size: 22px;
+    color:rgb(90, 86, 86) ;
+    text-transform: capitalize;
+}
+.about p span{
+    font-size: 23px;
+    color: rgb(1, 41, 142);
+    font-weight: bold;
+}
+.about button{
+    color: white;
+    background-color: rgb(1, 41, 142);
+    padding:15px;
+    border-radius: 10px;
+    font-size: 17px;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+}
+
+/*skills*/
+
+.skills{
+     padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    background-color: white;
+    margin: 20px auto;
+}
+.skills h2{
+    text-transform: capitalize;
+    color:rgb(1, 41, 142) ;
+    font-size: 25px;
+}
+.skills p{
+    text-transform: capitalize;
+    font-size: 17px;
+}
+.cards{
+    display:flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.card{
+    padding: 12px;
+    background-color: rgba(214, 211, 211, 0.818);
+    border-radius: 15px;
+}
+.card h3{
+    text-transform: uppercase;
+    color: rgb(1, 41, 142);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.card p{
+    text-transform: capitalize;
+    max-width: 180px;
+}
+
+
+/*experience*/
+
+.experience{
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    background-color: white;
+    margin: 20px auto;
+}
+.experience h2{
+     text-transform: capitalize;
+    color:rgb(1, 41, 142) ;
+    font-size: 25px;
+}
+.jop{
+    background-color: rgba(214, 211, 211, 0.818);
+    border-left: 5px solid rgb(6, 67, 223);
+    padding: 10px 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.jop h3{
+    text-transform: capitalize;
+}
+.jop h4{
+    text-transform: capitalize;
+    color: rgb(6, 67, 223);
+}
+.jop p{
+    text-transform: capitalize;
+}
+
+/*contact*/
+
+.contact{
+ padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    background-color:rgb(1, 41, 142);
+    margin: 20px auto;
+}
+.contact h2{
+     text-transform: capitalize;
+    color: white;
+    font-size: 25px;
+}
+.contact p{
+     color: rgba(240, 248, 255, 0.669);
+    text-transform: capitalize;
+    margin-bottom: 25px;
+}
+.contact .links a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    background-color: rgba(240, 219, 219, 0.292);
+    padding: 7px;
+    border-radius: 7px;
+    margin: 5px;
+}
+
+/*footer*/
+
+footer{
+     padding: 7px;
+    margin: 20px;
+    border-radius: 15px;
+    background-color:rgb(8, 23, 59);
+    margin: 20px auto;
+}
+footer h5{
+    text-align: center;
+    color: white;
+    text-transform: capitalize;
+    font-size: 18px;
+}
